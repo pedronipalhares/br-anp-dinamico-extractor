@@ -1,0 +1,26 @@
+{
+  "name": "Brazil · ANP Dinâmico",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_anp_dinamico",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_ANP_DINAMICO_GROUPS.csv",
+          "BR_ANP_DINAMICO_RAW.csv",
+          "BR_ANP_DINAMICO_SUMM_MARKET.csv",
+          "Liquidos_Vendas_Atual.csv",
+          "Liquidos_Vendas_Historico_2007_a_2017.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
