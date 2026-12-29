@@ -10,7 +10,7 @@ Follow changes in Brazilian fuel-market participation. Reconcile corporate group
 
 **Source** — `www.gov.br`
 
-1. [br_anp_dinamico](extractors/br_anp_dinamico.py) → `BR_ANP_DINAMICO_GROUPS.csv`, `BR_ANP_DINAMICO_RAW.csv`, `BR_ANP_DINAMICO_SUMM_MARKET.csv` and additional files.
+1. [br_anp_dinamico](extractors/br_anp_dinamico.py) → `BR_ANP_DINAMICO_GROUPS.csv`, `BR_ANP_DINAMICO_RAW.csv`, `BR_ANP_DINAMICO_SUMM_MARKET.csv`.
 
 **Implementation guide** — [`_fetch_with_bypass()`](extractors/br_anp_dinamico.py#L68) · [`fetch_with_playwright()`](extractors/br_anp_dinamico.py#L91) · [`_download_and_extract_zip()`](extractors/br_anp_dinamico.py#L216) · [`_process_sales_data()`](extractors/br_anp_dinamico.py#L230) · [`normalized_header()`](extractors/br_anp_dinamico.py#L247) · [`extract()`](extractors/br_anp_dinamico.py#L374) · [`run()`](extractors/br_anp_dinamico.py#L408)
 
@@ -50,8 +50,6 @@ Look under `datasets/`. The runner checks for populated files and reports how ma
 | `BR_ANP_DINAMICO_GROUPS.csv` | `Year`, `Month`, `ProductName`, `RegionOrigin`, `StateOrigin`, `RegionDestination`, `StateDestination`, `Market`, `Date`, `CompanyGroup`, `k_m3` |
 | `BR_ANP_DINAMICO_RAW.csv` | `Year`, `Month`, `Company`, `ProductName`, `RegionOrigin`, `StateOrigin`, `RegionDestination`, `StateDestination`, `Market`, `k_m3`, `Date`, `CompanyGroup` |
 | `BR_ANP_DINAMICO_SUMM_MARKET.csv` | `Date`, `ProductName`, `StateDestination`, `Market`, `k_m3` |
-| `Liquidos_Vendas_Atual.csv` | Source-dependent fields. Inspect the output header. |
-| `Liquidos_Vendas_Historico_2007_a_2017.csv` | Source-dependent fields. Inspect the output header. |
 
 ## Inspect a result
 
